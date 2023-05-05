@@ -6,7 +6,7 @@
 |---	|---	|---	|---	|---	|
 |Admin   	|X   	|   	|IRC   	|Not customizable   	|
 |Info   	|X   	|   	|IRC   	|   	|
-|Invite   	|   	|   	|   	|   	|
+|Invite   	|   	|   	|IRC   	|   	|
 |Ison   	|X   	|   	|IRC   	|   	|
 |Join   	|X   	|   	|IRC   	|   	|
 |Kick   	|X   	|   	|IRC   	|   	|
@@ -29,29 +29,29 @@
 |Userhost   	|X   	|   	|IRC   	|   	|
 |Users   	|X   	|   	|IRC   	|Unsupported/Disabled   	|
 |Version   	|X   	|   	|IRC   	|   	|
-|Who   	|   	|   	|   	|   	|
+|Who   	|   	|   	|   	|IRC   	|
 |Whois   	|X   	|   	|IRC   	|Missing some raws   	|
 |Whowas   	|X   	|   	|IRC   	|Unsupported   	|
-|Access   	|   	|   	|   	|   	|
-|Auth   	|X   	|   	|IRC~IRC8   	|GateKeeper V4, NTLM (Does not work on Windows11 Arm?)   	|
-|Away   	|   	|   	|   	|   	|
-|Create   	|   	|   	|   	|   	|
-|Data   	|   	|   	|   	|   	|
-|Event   	|   	|   	|   	|   	|
-|Ircx   	|X   	|   	|   	|   	|
-|Isircx   	|   	|   	|   	|   	|
-|Kill   	|   	|   	|   	|   	|
-|Listx   	|   	|   	|   	|   	|
+|Access   	|   	|   	|IRCX   	|   	|
+|Auth   	|X   	|   	|IRCX~IRC8   	|GateKeeper V4, NTLM (Does not work on Windows11 Arm?)   	|
+|Away   	|   	|   	|IRCX   	|   	|
+|Create   	|   	|   	|IRCX   	|   	|
+|Data   	|   	|   	|IRCX   	|   	|
+|Event   	|   	|   	|IRCX   	|   	|
+|Ircx   	|X   	|   	|IRCX   	|   	|
+|Isircx   	|   	|   	|IRCX   	|   	|
+|Kill   	|   	|   	|IRCX   	|   	|
+|Listx   	|   	|   	|IRCX   	|   	|
 |Prop   	|X   	|   	|IRCX   	|Some properties are not implemented, or functional (See props)   	|
-|Reply   	|   	|   	|   	|   	|
-|Request   	|   	|   	|   	|   	|
+|Reply   	|   	|   	|IRCX   	|   	|
+|Request   	|   	|   	|IRCX   	|   	|
 |Whisper   	|X   	|   	|IRCX   	|Some raws are unavailable   	|
 |Ircvers   	|X   	|   	|IRC3   	|   	|
-|Operwall   	|   	|   	|   	|   	|
-|Redirect  	|   	|   	|   	|   	|
-|   	|   	|   	|   	|   	|
-|   	|   	|   	|   	|   	|
-|   	|   	|   	|   	|   	|
+|Operwall   	|   	|   	|IRC3   	|   	|
+|Redirect  	|   	|   	|IRC3   	|   	|
+|Linksx   	|   	|   	|IRC3   	|   	|
+|Lusersx   	|   	|   	|IRC3   	|   	|
+|Stats   	|   	|   	|IRC3   	|   	|
 |   	|   	|   	|   	|   	|
 |   	|   	|   	|   	|   	|
 |   	|   	|   	|   	|   	|
@@ -85,6 +85,9 @@
 |NoWhisper   	|   	|   	|IRCX   	|   	|
 |Registered   	|   	|   	|IRCX   	|   	|
 |Service   	|   	|   	|IRCX   	|   	|
+|NoGuestWhisper   	|   	|   	|IRC3   	|   	|
+|SubscriberOnly   	|   	|   	|IRC3   	|   	|
+|   	|   	|   	|   	|   	|
 |   	|   	|   	|   	|   	|
 
 
