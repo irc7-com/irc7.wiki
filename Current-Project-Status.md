@@ -1,20 +1,69 @@
-Commands
+# Chat Server
+
+## Commands
 
 |Name   	|Implemented   	|Irc   	|Details   	|   	|
 |---	|---	|---	|---	|---	|
-|Admin   	|   	|   	|   	|   	|
-|Info   	|   	|   	|   	|   	|
+|Admin   	|X   	|   	|IRC   	|Not customizable   	|
+|Info   	|X   	|   	|IRC   	|   	|
 |Invite   	|   	|   	|   	|   	|
-|Ison   	|   	|   	|   	|   	|
-|Join   	|   	|   	|   	|   	|
-|Kick   	|   	|   	|   	|   	|
-|Links   	|   	|   	|   	|   	|
-|List   	|   	|   	|   	|   	|
-|Mode   	|   	|   	|   	|   	|
-|Names   	|   	|   	|   	|   	|
-|Nick   	|   	|   	|   	|   	|
+|Ison   	|X   	|   	|IRC   	|   	|
+|Join   	|X   	|   	|IRC   	|   	|
+|Kick   	|X   	|   	|IRC   	|   	|
+|Links   	|X   	|   	|IRC   	|   	|
+|List   	|X   	|   	|IRC   	|   	|
+|Mode   	|X   	|   	|IRC   	|Some modes not available (See modes)   	|
+|Names   	|X   	|   	|IRC~IRC8   	|   	|
+|Nick   	|-   	|   	|IRC   	|Cannot change nickname after register   	|
+|Notice   	|X   	|   	|IRC   	|   	|
+|Part   	|X   	|   	|IRC   	|   	|
+|Pass   	|X   	|   	|IRC   	|No credentials store   	|
+|Ping   	|X   	|   	|IRC   	|   	|
+|Pong   	|X   	|   	|IRC   	|   	|
+|Privmsg   	|X   	|   	|IRC   	|   	|
+|Quit   	|X   	|   	|IRC   	|   	|
+|Time   	|X   	|   	|IRC   	|   	|
+|Topic   	|X   	|   	|IRC   	|   	|
+|Trace   	|X   	|   	|IRC   	|Unsupported   	|
+|User   	|X   	|   	|IRC   	|Needs verification   	|
+|Userhost   	|X   	|   	|IRC   	|   	|
+|Users   	|X   	|   	|IRC   	|Unsupported/Disabled   	|
+|Version   	|X   	|   	|IRC   	|   	|
+|Who   	|   	|   	|   	|   	|
+|Whois   	|X   	|   	|IRC   	|Missing some raws   	|
+|Whowas   	|X   	|   	|IRC   	|Unsupported   	|
+|Access   	|   	|   	|   	|   	|
+|Auth   	|X   	|   	|IRC~IRC8   	|GateKeeper V4, NTLM (Does not work on Windows11 Arm?)   	|
+|Away   	|   	|   	|   	|   	|
+|Create   	|   	|   	|   	|   	|
+|Data   	|   	|   	|   	|   	|
+|Event   	|   	|   	|   	|   	|
+|Ircx   	|X   	|   	|   	|   	|
+|Isircx   	|   	|   	|   	|   	|
+|Kill   	|   	|   	|   	|   	|
+|Listx   	|   	|   	|   	|   	|
+|Prop   	|X   	|   	|IRCX   	|Some properties are not implemented, or functional (See props)   	|
+|Reply   	|   	|   	|   	|   	|
+|Request   	|   	|   	|   	|   	|
+|Whisper   	|X   	|   	|IRCX   	|Some raws are unavailable   	|
+|Ircvers   	|X   	|   	|IRC3   	|   	|
+|Operwall   	|   	|   	|   	|   	|
 |   	|   	|   	|   	|   	|
 |   	|   	|   	|   	|   	|
 |   	|   	|   	|   	|   	|
 |   	|   	|   	|   	|   	|
 |   	|   	|   	|   	|   	|
+
+
+# Directory Server
+
+## Commands
+
+|Name   	|Implemented   	|Irc   	|Details   	|   	|
+|---	|---	|---	|---	|---	|
+|Create   	|   	|   	|   	|   	|
+|Finds   	|X   	|   	|   	|Not connected to CS   	|
+|Ircvers   	|X   	|   	|   	|   	|
+|   	|   	|   	|   	|   	|
+|   	|   	|   	|   	|   	|
+
