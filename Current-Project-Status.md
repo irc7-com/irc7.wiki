@@ -101,6 +101,76 @@
 |Isircx   	|X   	|   	|IRCX   	|   	|
 |Host   	|X   	|   	|IRC3   	|   	|
 
+## Channel Props
+
+|Name   	|Implemented   	|Irc   	|Details   	|   	|
+|---	|---	|---	|---	|---	|
+|ACCOUNT   	|   	|IRCX   	|   	|   	|
+|CLIENT   	|   	|IRCX   	|   	|   	|
+|CLIENTGUID   	|   	|IRCX   	|   	|   	|
+|CREATION   	|   	|IRCX   	|   	|   	|
+|HOSTKEY   	|   	|IRCX   	|   	|   	|
+|LAG   	|   	|   	|IRCX   	|   	|
+|LANGUAGE   	|   	|IRCX   	|   	|   	|
+|MEMBERKEY   	|   	|IRCX   	|   	|   	|
+|NAME   	|   	|IRCX   	|   	|   	|
+|OID   	|   	|   	|IRCX   	|   	|
+|ONJOIN   	|   	|IRCX   	|   	|   	|
+|ONPART   	|   	|IRCX   	|   	|   	|
+|OWNERKEY   	|X   	|IRCX   	|   	|   	|
+|PICS   	|   	|IRCX   	|   	|   	|
+|SERVICEPATH   	|   	|IRCX   	|   	|   	|
+|SUBJECT   	|   	|IRCX   	|   	|   	|
+|TOPIC   	|X   	|IRCX   	|   	|   	|
+|   	|   	|   	|   	|   	|
+|   	|   	|   	|   	|   	|
+|   	|   	|   	|   	|   	|
+|   	|   	|   	|   	|   	|
+|   	|   	|   	|   	|   	|
+|   	|   	|   	|   	|   	|
+|   	|   	|   	|   	|   	|
+
+## User Props
+
+|Name   	|Implemented   	|Irc   	|Details   	|   	|
+|---	|---	|---	|---	|---	|
+|OID   	|   	|   	|IRCX   	|   	|
+|NAME   	|   	|IRCX   	|   	|   	|
+|MSNPROFILE   	|   	|IRC3   	|   	|   	|
+|   	|   	|   	|   	|   	|
+|   	|   	|   	|   	|   	|
+|   	|   	|   	|   	|   	|
+
+
+## Server Access
+
+|Name   	|Implemented   	|Irc   	|Details   	|   	|
+|---	|---	|---	|---	|---	|
+|DENY   	|   	|   	|   	|   	|
+
+
+## Channel Access
+
+|Name   	|Implemented   	|Irc   	|Details   	|   	|
+|---	|---	|---	|---	|---	|
+|GRANT   	|   	|   	|   	|   	|
+|DENY   	|   	|   	|   	|   	|
+|OWNER   	|   	|   	|   	|   	|
+|HOST   	|   	|   	|   	|   	|
+|VOICE   	|   	|   	|   	|   	|
+
+
+## User Access
+
+|Name   	|Implemented   	|Irc   	|Details   	|   	|
+|---	|---	|---	|---	|---	|
+|GRANT   	|   	|   	|   	|   	|
+|DENY   	|   	|   	|   	|   	|
+|   	|   	|   	|   	|   	|
+|   	|   	|   	|   	|   	|
+|   	|   	|   	|   	|   	|
+
+
 # Directory Server
 
 ## Commands
