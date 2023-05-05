@@ -48,12 +48,58 @@
 |Whisper   	|X   	|   	|IRCX   	|Some raws are unavailable   	|
 |Ircvers   	|X   	|   	|IRC3   	|   	|
 |Operwall   	|   	|   	|   	|   	|
+|Redirect  	|   	|   	|   	|   	|
+|   	|   	|   	|   	|   	|
+|   	|   	|   	|   	|   	|
+|   	|   	|   	|   	|   	|
+|   	|   	|   	|   	|   	|
 |   	|   	|   	|   	|   	|
 |   	|   	|   	|   	|   	|
 |   	|   	|   	|   	|   	|
 |   	|   	|   	|   	|   	|
 |   	|   	|   	|   	|   	|
 
+## Channel Modes
+
+|Name   	|Implemented   	|Irc   	|Details   	|   	|
+|---	|---	|---	|---	|---	|
+|BanList   	|   	|   	|IRC   	|   	|
+|InviteOnly   	|   	|   	|IRC   	|   	|
+|Key   	|   	|   	|IRC   	|   	|
+|Moderated   	|X   	|   	|IRC   	|   	|
+|NoExtern   	|X   	|   	|IRC   	|   	|
+|Private   	|   	|   	|IRC   	|   	|
+|Secret   	|   	|   	|IRC   	|   	|
+|TopicOp   	|   	|   	|IRC   	|   	|
+|UserLimit   	|   	|   	|IRC   	|   	|
+|Operator   	|X   	|   	|IRC   	|   	|
+|Voice   	|X   	|   	|IRC   	|   	|
+|Owner   	|X   	|   	|IRCX   	|   	|
+|Auditorium   	|   	|   	|IRCX   	|   	|
+|AuthOnly   	|   	|   	|IRCX   	|   	|
+|Clone   	|   	|   	|IRCX   	|   	|
+|Cloneable   	|   	|   	|IRCX   	|   	|
+|Hidden   	|   	|   	|IRCX   	|   	|
+|Knock   	|   	|   	|IRCX   	|   	|
+|NoFormat   	|   	|   	|IRCX   	|   	|
+|NoWhisper   	|   	|   	|IRCX   	|   	|
+|Registered   	|   	|   	|IRCX   	|   	|
+|Service   	|   	|   	|IRCX   	|   	|
+|   	|   	|   	|   	|   	|
+
+
+## User Modes
+
+|Name   	|Implemented   	|Irc   	|Details   	|   	|
+|---	|---	|---	|---	|---	|
+|Invisible   	|   	|   	|IRC   	|   	|
+|Oper   	|   	|   	|IRC   	|   	|
+|ServerNotice   	|   	|   	|IRC   	|   	|
+|WallOps   	|   	|   	|IRC   	|   	|
+|Admin   	|   	|   	|IRCX   	|   	|
+|Gag   	|   	|   	|IRCX   	|   	|
+|Isircx   	|X   	|   	|IRCX   	|   	|
+|Host   	|X   	|   	|IRC3   	|   	|
 
 # Directory Server
 
@@ -64,6 +110,15 @@
 |Create   	|   	|   	|   	|   	|
 |Finds   	|X   	|   	|   	|Not connected to CS   	|
 |Ircvers   	|X   	|   	|   	|   	|
+|Listz   	|   	|   	|   	|   	|
 |   	|   	|   	|   	|   	|
 |   	|   	|   	|   	|   	|
-
+|   	|   	|   	|   	|   	|
+|   	|   	|   	|   	|   	|
+|   	|   	|   	|   	|   	|
+|   	|   	|   	|   	|   	|
+|   	|   	|   	|   	|   	|
+|   	|   	|   	|   	|   	|
+|   	|   	|   	|   	|   	|
+|   	|   	|   	|   	|   	|
+|   	|   	|   	|   	|   	|
