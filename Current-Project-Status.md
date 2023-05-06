@@ -52,7 +52,7 @@
 |Linksx   	|   	|   	|IRC3   	|   	|
 |Lusersx   	|   	|   	|IRC3   	|   	|
 |Stats   	|   	|   	|IRC3   	|   	|
-|   	|   	|   	|   	|   	|
+|Goto   	|X   	|   	|IRC3   	|20% @ Math.Ceiling   	|
 |   	|   	|   	|   	|   	|
 |   	|   	|   	|   	|   	|
 |   	|   	|   	|   	|   	|
@@ -64,14 +64,14 @@
 |Name   	|Implemented   	|Irc   	|Details   	|   	|
 |---	|---	|---	|---	|---	|
 |BanList   	|   	|   	|IRC   	|   	|
-|InviteOnly   	|   	|   	|IRC   	|   	|
-|Key   	|   	|   	|IRC   	|   	|
+|InviteOnly   	|X   	|   	|IRC   	|   	|
+|Key   	|X   	|   	|IRC   	|   	|
 |Moderated   	|X   	|   	|IRC   	|   	|
 |NoExtern   	|X   	|   	|IRC   	|   	|
 |Private   	|   	|   	|IRC   	|   	|
 |Secret   	|   	|   	|IRC   	|   	|
-|TopicOp   	|   	|   	|IRC   	|   	|
-|UserLimit   	|   	|   	|IRC   	|   	|
+|TopicOp   	|X   	|   	|IRC   	|   	|
+|UserLimit   	|X   	|   	|IRC   	|   	|
 |Operator   	|X   	|   	|IRC   	|   	|
 |Voice   	|X   	|   	|IRC   	|   	|
 |Owner   	|X   	|   	|IRCX   	|   	|
