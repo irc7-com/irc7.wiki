@@ -29,18 +29,18 @@
 |Userhost   	|X   	|   	|IRC   	|   	|
 |Users   	|X   	|   	|IRC   	|Unsupported/Disabled   	|
 |Version   	|X   	|   	|IRC   	|   	|
-|Who   	|   	|   	|   	|IRC   	|
+|Who   	|X   	|   	|   	|IRC   	|
 |Whois   	|X   	|   	|IRC   	|Missing some raws   	|
 |Whowas   	|X   	|   	|IRC   	|Unsupported   	|
-|Access   	|   	|   	|IRCX   	|   	|
+|Access   	|X   	|   	|IRCX   	|   	|
 |Auth   	|X   	|   	|IRCX~IRC8   	|GateKeeper V4, NTLM (Does not work on Windows11 Arm?)   	|
-|Away   	|   	|   	|IRCX   	|   	|
+|Away   	|X   	|   	|IRCX   	|   	|
 |Create   	|   	|   	|IRCX   	|   	|
 |Data   	|   	|   	|IRCX   	|   	|
 |Event   	|   	|   	|IRCX   	|   	|
 |Ircx   	|X   	|   	|IRCX   	|   	|
 |Isircx   	|   	|   	|IRCX   	|   	|
-|Kill   	|   	|   	|IRCX   	|   	|
+|Kill   	|X   	|   	|IRC   	|   	|
 |Listx   	|   	|   	|IRCX   	|   	|
 |Prop   	|X   	|   	|IRCX   	|Some properties are not implemented, or functional (See props)   	|
 |Reply   	|   	|   	|IRCX   	|   	|
@@ -68,8 +68,8 @@
 |Key   	|X   	|   	|IRC   	|   	|
 |Moderated   	|X   	|   	|IRC   	|   	|
 |NoExtern   	|X   	|   	|IRC   	|   	|
-|Private   	|   	|   	|IRC   	|   	|
-|Secret   	|   	|   	|IRC   	|   	|
+|Private   	|X   	|   	|IRC   	|   	|
+|Secret   	|X   	|   	|IRC   	|   	|
 |TopicOp   	|X   	|   	|IRC   	|   	|
 |UserLimit   	|X   	|   	|IRC   	|   	|
 |Operator   	|X   	|   	|IRC   	|   	|
@@ -79,7 +79,7 @@
 |AuthOnly   	|   	|   	|IRCX   	|   	|
 |Clone   	|   	|   	|IRCX   	|   	|
 |Cloneable   	|   	|   	|IRCX   	|   	|
-|Hidden   	|   	|   	|IRCX   	|   	|
+|Hidden   	|X   	|   	|IRCX   	|   	|
 |Knock   	|   	|   	|IRCX   	|   	|
 |NoFormat   	|   	|   	|IRCX   	|   	|
 |NoWhisper   	|   	|   	|IRCX   	|   	|
@@ -95,11 +95,11 @@
 
 |Name   	|Implemented   	|Irc   	|Details   	|   	|
 |---	|---	|---	|---	|---	|
-|Invisible   	|   	|   	|IRC   	|   	|
-|Oper   	|   	|   	|IRC   	|   	|
+|Invisible   	|X   	|   	|IRC   	|   	|
+|Oper   	|X   	|   	|IRC   	|   	|
 |ServerNotice   	|   	|   	|IRC   	|   	|
 |WallOps   	|   	|   	|IRC   	|   	|
-|Admin   	|   	|   	|IRCX   	|   	|
+|Admin   	|X   	|   	|IRCX   	|   	|
 |Gag   	|   	|   	|IRCX   	|   	|
 |Isircx   	|X   	|   	|IRCX   	|   	|
 |Host   	|X   	|   	|IRC3   	|   	|
@@ -111,13 +111,13 @@
 |ACCOUNT   	|   	|IRCX   	|   	|   	|
 |CLIENT   	|   	|IRCX   	|   	|   	|
 |CLIENTGUID   	|   	|IRCX   	|   	|   	|
-|CREATION   	|   	|IRCX   	|   	|   	|
-|HOSTKEY   	|   	|IRCX   	|   	|   	|
+|CREATION   	|X   	|IRCX   	|   	|   	|
+|HOSTKEY   	|X   	|IRCX   	|   	|   	|
 |LAG   	|   	|   	|IRCX   	|   	|
-|LANGUAGE   	|   	|IRCX   	|   	|   	|
+|LANGUAGE   	|X   	|IRCX   	|   	|   	|
 |MEMBERKEY   	|   	|IRCX   	|   	|   	|
-|NAME   	|   	|IRCX   	|   	|   	|
-|OID   	|   	|   	|IRCX   	|   	|
+|NAME   	|X   	|IRCX   	|   	|   	|
+|OID   	|   	|X   	|IRCX   	|   	|
 |ONJOIN   	|   	|IRCX   	|   	|   	|
 |ONPART   	|   	|IRCX   	|   	|   	|
 |OWNERKEY   	|X   	|IRCX   	|   	|   	|
@@ -137,9 +137,9 @@
 
 |Name   	|Implemented   	|Irc   	|Details   	|   	|
 |---	|---	|---	|---	|---	|
-|OID   	|   	|   	|IRCX   	|   	|
-|NAME   	|   	|IRCX   	|   	|   	|
-|MSNPROFILE   	|   	|IRC3   	|   	|   	|
+|OID   	|X   	|   	|IRCX   	|   	|
+|NAME   	|X   	|IRCX   	|   	|   	|
+|MSNPROFILE   	|X   	|IRC3   	|   	|   	|
 |   	|   	|   	|   	|   	|
 |   	|   	|   	|   	|   	|
 |   	|   	|   	|   	|   	|
