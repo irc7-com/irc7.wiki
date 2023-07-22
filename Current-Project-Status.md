@@ -6,7 +6,7 @@
 |---	|---	|---	|---	|---	|
 |Admin   	|X   	|   	|IRC   	|Not customizable   	|
 |Info   	|X   	|   	|IRC   	|   	|
-|Invite   	|   	|   	|IRC   	|   	|
+|Invite   	|X   	|   	|IRC   	|   	|
 |Ison   	|X   	|   	|IRC   	|   	|
 |Join   	|X   	|   	|IRC   	|   	|
 |Kick   	|X   	|   	|IRC   	|   	|
